@@ -442,7 +442,7 @@ class Markdown:
 
         """
 
-        encoding = encoding or "utf-8"
+        encoding = encoding or "utf-16"
 
         # Read the source
         if input:
